@@ -241,3 +241,9 @@ pixel2motion supports multiple databases out of the box:
 - **Tests**: H2 (fast, resets cleanly)
 
 Switching backend is one line in `application.yaml` — no code changes.
+
+
+## Internal Use Only
+Distribution outside the organization is prohibited.
+Commercial usage is not authorized.
+Contact the maintainer team for access guidelines.
