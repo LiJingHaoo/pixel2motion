@@ -222,3 +222,22 @@ git push -u origin main
   <br>
   <sub>Classic hand-drawn growth curve for Pixel2Motion GitHub stars.</sub>
 </p>
+
+
+## Database Backends
+
+pixel2motion supports multiple databases out of the box:
+
+| Database | Tier | Use Case |
+|----------|------|----------|
+| **PostgreSQL 16** | Production | Default, full feature set |
+| **MySQL 8** | Production | Good if already standardized |
+| **SQLite** | Development | Zero-config, single file |
+| **H2** | Testing | In-memory, fast for CI |
+
+### Recommendation
+- **Dev**: SQLite (no setup)
+- **Staging/Prod**: PostgreSQL (JSONB, partial indexes, CTEs)
+- **Tests**: H2 (fast, resets cleanly)
+
+Switching backend is one line in `application.yaml` — no code changes.
